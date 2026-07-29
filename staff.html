@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Staff Management</title>
+<link rel="stylesheet" href="staff.css">
+</head>
+
+<body class="staff-body">
+
+<h2>👨‍⚕️ Staff Management</h2>
+
+<div class="staff-form">
+  <input type="text" id="name" placeholder="Staff Name">
+  <input type="text" id="role" list="roleOptions" placeholder="Select Role">
+
+<datalist id="roleOptions">
+  <option value="Pharmacist">
+  <option value="Helper">
+  <option value="Admin">
+</datalist>
+  <input type="number" id="age" placeholder="Age">
+  <button onclick="addStaff()">Add Staff</button>
+  <button onclick="showAvailable()" class="green-btn">Available</button>
+  <button onclick="showLeave()" class="orange-btn">On Leave</button>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Role</th>
+      <th>Age</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="staffTable"></tbody>
+</table>
+
+<script src="staff.js"></script>
+
+</body>
+</html>

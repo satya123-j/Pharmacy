@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VIT Pharmacy Management System - Login</title>
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Login JS -->
+    <script src="login.js" defer></script>
+</head>
+<body>
+
+    <!-- 🦠 Animation Scene -->
+<div class="animation-scene">
+
+    <!-- Medicine -->
+    <div class="character medicine" onclick="attack(this)">
+        💊
+    </div>
+
+    <!-- Bacteria -->
+    <div class="character bacteria" onclick="attack(this)">
+        🦠
+    </div>
+
+</div>
+    <div class="login-container">
+        <h1>VIT Pharmacy Management System</h1>
+        <h3>Admin Login</h3>
+
+        <form onsubmit="return validateLogin()">
+
+            <!-- Branch -->
+            <label>Branch</label>
+            <input type="text" id="branch" placeholder="Enter Branch (e.g., VIT Vellore)" required>
+
+            <!-- Username -->
+            <label>Username</label>
+            <input type="text" id="username" placeholder="Enter Username" required>
+
+            <!-- Password -->
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter Password" required>
+
+            <!-- Login Button -->
+            <button type="submit">Login</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

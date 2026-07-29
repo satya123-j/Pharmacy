@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reports</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="report.js" defer></script>
+</head>
+<body>
+
+<div class="card">
+    <h2>📊 Pharmacy Reports</h2>
+
+    <!-- Date Filter -->
+    <div class="filter-box">
+        <input type="date" id="fromDate">
+        <input type="date" id="toDate">
+        <button type="button" onclick="filterReports()">Filter</button>
+    </div>
+
+    <!-- History Table -->
+    <table id="reportTable">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Medicine</th>
+                <th>Quantity</th>
+                <th>Reg Number</th>
+                <th>Student Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Data loads here -->
+        </tbody>
+    </table>
+</div>
+
+
+</body>
+</html>

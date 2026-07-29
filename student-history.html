@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Medicine History</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="student-history.js" defer></script>
+</head>
+<body>
+
+<div class="card">
+    <h2>👨‍🎓 Student Medicine Usage History</h2>
+
+    <!-- Search + Date Filter -->
+    <div class="filter-box">
+        <input type="text" id="studentId" placeholder="Student ID">
+        <input type="text" id="studentName" placeholder="Student Name">
+        <input type="date" id="fromDate">
+        <input type="date" id="toDate">
+        <button onclick="searchHistory()">Search</button>
+    </div>
+
+    <!-- History Table -->
+    <table id="historyTable">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Medicine</th>
+                <th>Quantity</th>
+                <th>Price / Unit</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td colspan="5">Enter details to view history</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Total Summary -->
+    <h3 id="grandTotal" style="text-align:right; margin-top:15px;"></h3>
+
+    <!-- Print -->
+    <button onclick="window.print()" style="margin-top:15px;">
+        🖨️ Print Report
+    </button>
+</div>
+
+
+</body>
+</html>

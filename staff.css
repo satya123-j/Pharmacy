@@ -1,0 +1,222 @@
+/* ================= BODY ================= */
+.staff-body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f0fdf4);
+  padding: 30px;
+}
+
+/* ================= TITLE ================= */
+h2 {
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+/* ================= FORM (GLASS UI) ================= */
+.staff-form {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* ================= INPUTS ================= */
+.staff-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  width: 200px;
+  background: #f1f5f9;
+  outline: none;
+  transition: 0.3s;
+}
+
+.staff-form input:focus {
+  background: white;
+  box-shadow: 0 0 0 2px #38bdf8;
+}
+
+/* ================= BUTTON BASE ================= */
+.staff-form button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* ================= ADD BUTTON ================= */
+.staff-form button:first-of-type {
+  background: linear-gradient(135deg, #0f4c81, #1e3a8a);
+  color: white;
+}
+
+.staff-form button:first-of-type:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ================= FILTER BUTTONS ================= */
+.green-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.orange-btn {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: white;
+}
+
+.green-btn:hover,
+.orange-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  margin-top: 25px;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ================= HEADER ================= */
+thead {
+  background: linear-gradient(135deg, #0f4c81, #1e3a8a);
+  color: white;
+}
+
+th {
+  padding: 16px;
+  font-weight: 500;
+}
+
+/* ================= ROWS ================= */
+td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* ZEBRA STRIPES */
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+/* HOVER EFFECT */
+tbody tr:hover {
+  background: #e0f2fe;
+  transition: 0.2s;
+}
+
+/* ================= ACTION BUTTONS ================= */
+td button {
+  padding: 6px 12px;
+  margin: 3px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* DELETE */
+td button:last-child {
+  background: #ef4444;
+  color: white;
+}
+
+td button:last-child:hover {
+  background: #dc2626;
+}
+
+/* TOGGLE */
+td button:first-child {
+  background: #3b82f6;
+  color: white;
+}
+
+td button:first-child:hover {
+  background: #2563eb;
+}
+
+/* ================= ROLE BADGES ================= */
+.role {
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.role.Helper {
+  background: #f59e0b;
+}
+
+.role.Pharmacist {
+  background: #22c55e;
+}
+
+.role.Admin {
+  background: #3b82f6;
+}
+
+/* ================= STATUS BADGES ================= */
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.available {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status.leave {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+/* ================= ANIMATION ================= */
+table,
+.staff-form {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .staff-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .staff-form input {
+    width: 100%;
+  }
+
+  table {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Issue Medicine - Sales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="sales.js" defer></script>
+</head>
+<body>
+
+<div class="card">
+    <h2>🧾 Sale Medicine</h2>
+
+    <div class="form-grid">
+
+        <!-- Student Details -->
+        <input type="text" id="studentId" placeholder="Student ID" required>
+        <input type="text" id="studentName" placeholder="Student Name" required>
+
+        <!-- Medicine Details -->
+        <input type="number" id="medId" placeholder="Medicine ID" required onblur="fetchMedicine()">
+
+        <input type="text" id="medName" placeholder="Medicine Name" readonly>
+
+        <input type="number" id="price" placeholder="Price per unit" readonly>
+
+        <!-- Quantity Input -->
+        <input type="number" 
+               id="issueQty" 
+               placeholder="Enter Quantity" 
+               min="1" 
+               oninput="calculateTotal()" 
+               required>
+
+    </div>
+
+    <button type="button" onclick="issueMedicine()">Sale Medicine</button>
+
+    <p id="totalAmountDisplay" class="amount-text"></p>
+    <p id="message"></p>
+
+</div>
+
+</body>
+</html>

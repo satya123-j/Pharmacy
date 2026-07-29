@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacy Management System - Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="db-body">
+
+<!-- ================= SIDEBAR ================= -->
+<div class="db-sidebar">
+    <div class="db-profile">
+        <img src="https://i.pravatar.cc/80">
+        <h3>Admin</h3>
+        <p>Pharmacy Manager</p>
+    </div>
+
+    <ul class="db-menu">
+        <li><a class="active" href="#">🏠 Dashboard</a></li>
+        <li><a href="medicine.html">💊 Medicines</a></li>
+        <li><a href="stock.html">📦 Stock</a></li>
+        <li><a href="issue.html">💉 Issue Medicine</a></li>
+        <li><a href="sales.html">💰 Sales</a></li>
+        <li><a href="report.html">📊 Reports</a></li>
+        <li><a href="student-history.html">👨‍🎓 Student History</a></li>
+        <li><a href="staff.html">👨‍⚕️ Staff</a></li>
+    </ul>
+</div>
+
+<!-- ================= MAIN ================= -->
+<div class="db-main">
+
+    <!-- HEADER -->
+    <div class="db-header">
+        <div>
+            <h1>Dashboard</h1>
+            <p>Pharmacy Management System - Real-time Overview</p>
+        </div>
+
+        <div class="db-header-right">
+            <span id="dateTime"></span>
+            <button onclick="window.location.href='medicine.html'">+ Add Medicine</button>
+            <button onclick="window.location.href='report.html'">Export Report</button>
+        </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="db-strip">
+        <div class="strip-card">
+            <span id="totalMed">0</span>
+            <p>Total Medicines</p>
+        </div>
+
+        <div class="strip-card">
+            <span id="lowStock">0</span>
+            <p>Low Stock</p>
+        </div>
+
+        <div class="strip-card">
+            <span id="expired">0</span>
+            <p>Expired</p>
+        </div>
+
+        <div class="strip-card">
+            <span id="outStock">0</span>
+            <p>Out of Stock</p>
+        </div>
+    </div>
+
+    <!-- SALES CARDS -->
+    <div class="db-cards">
+        <div class="card">
+            <h2 id="todaySales">₹0</h2>
+            <p>Today's Sales</p>
+        </div>
+
+        <div class="card">
+            <h2 id="medicinesIssued">0</h2>
+            <p>Medicines Issued</p>
+        </div>
+
+        <div class="card">
+            <h2 id="weeklySales">₹0</h2>
+            <p>Weekly Sales</p>
+        </div>
+
+        <div class="card">
+            <h2 id="monthlySales">₹0</h2>
+            <p>Monthly Sales</p>
+        </div>
+    </div>
+
+    <!-- REPORTS & MEDICINES SECTION -->
+    <div class="db-bottom-section">
+        <!-- RECENT REPORTS -->
+        <div class="recent-reports-box">
+            <div class="box-header">
+                <h3>📋 Recent Reports</h3>
+                <a href="report.html" class="view-all-link">View All →</a>
+            </div>
+            <div class="reports-list">
+                <div class="report-item">
+                    <div class="report-icon">📊</div>
+                    <div class="report-details">
+                        <p class="report-title">Weekly Sales Report</p>
+                        <p class="report-meta">Generated 2 hours ago</p>
+                    </div>
+                    <span class="report-badge">Completed</span>
+                </div>
+                <div class="report-item">
+                    <div class="report-icon">💊</div>
+                    <div class="report-details">
+                        <p class="report-title">Inventory Analysis</p>
+                        <p class="report-meta">Generated 4 hours ago</p>
+                    </div>
+                    <span class="report-badge">Completed</span>
+                </div>
+                <div class="report-item">
+                    <div class="report-icon">💰</div>
+                    <div class="report-details">
+                        <p class="report-title">Monthly Revenue Report</p>
+                        <p class="report-meta">Generated 1 day ago</p>
+                    </div>
+                    <span class="report-badge">Completed</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TOP MEDICINES -->
+        <div class="top-medicines-box">
+            <div class="box-header">
+                <h3>🏆 Top Medicines</h3>
+                <a href="medicine.html" class="view-all-link">View All →</a>
+            </div>
+            <div class="medicines-list">
+                <div class="medicine-item">
+                    <div class="medicine-rank">1</div>
+                    <div class="medicine-info">
+                        <p class="medicine-name">Aspirin 500mg</p>
+                        <p class="medicine-sold">245 units sold</p>
+                    </div>
+                    <span class="medicine-amount">₹2,450</span>
+                </div>
+                <div class="medicine-item">
+                    <div class="medicine-rank">2</div>
+                    <div class="medicine-info">
+                        <p class="medicine-name">Paracetamol 650mg</p>
+                        <p class="medicine-sold">198 units sold</p>
+                    </div>
+                    <span class="medicine-amount">₹1,980</span>
+                </div>
+                <div class="medicine-item">
+                    <div class="medicine-rank">3</div>
+                    <div class="medicine-info">
+                        <p class="medicine-name">Vitamin C Tablets</p>
+                        <p class="medicine-sold">156 units sold</p>
+                    </div>
+                    <span class="medicine-amount">₹1,560</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STAFF & ALERTS SECTION -->
+    <div class="db-bottom-section">
+        <!-- STAFF STATISTICS -->
+        <div class="staff-stats-box">
+            <div class="box-header">
+                <h3>👥 Staff Management</h3>
+                <a href="staff.html" class="view-all-link">View All →</a>
+            </div>
+            <div class="staff-grid">
+                <div class="staff-card primary">
+                    <div class="staff-icon">👤</div>
+                    <p class="staff-label">Total Staff</p>
+                    <p class="staff-value" id="totalStaff">0</p>
+                </div>
+                <div class="staff-card success">
+                    <div class="staff-icon">✔️</div>
+                    <p class="staff-label">Available</p>
+                    <p class="staff-value" id="availableStaff">0</p>
+                </div>
+                <div class="staff-card warning">
+                    <div class="staff-icon">🕐</div>
+                    <p class="staff-label">On Leave</p>
+                    <p class="staff-value" id="staffOnLeave">0</p>
+                </div>
+                <div class="staff-card info">
+                    <div class="staff-icon">🏥</div>
+                    <p class="staff-label">Shift Active</p>
+                    <p class="staff-value" id="shiftActive">0</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CRITICAL ALERTS -->
+        <div class="alerts-box">
+            <div class="box-header">
+                <h3>⚡ Critical Alerts</h3>
+                <a href="#" class="view-all-link">Settings</a>
+            </div>
+            <div id="alertsList" class="alerts-list">
+                <div class="alert-item warning">
+                    <span class="alert-icon">⚠️</span>
+                    <div class="alert-content">
+                        <p class="alert-title">Low Stock Items</p>
+                        <p class="alert-count"><strong id="lowStockCount">0</strong> medicines</p>
+                    </div>
+                </div>
+                <div class="alert-item danger">
+                    <span class="alert-icon">🔴</span>
+                    <div class="alert-content">
+                        <p class="alert-title">Expired Items</p>
+                        <p class="alert-count"><strong id="expiredCount">0</strong> medicines</p>
+                    </div>
+                </div>
+                <div class="alert-item danger">
+                    <span class="alert-icon">🔴</span>
+                    <div class="alert-content">
+                        <p class="alert-title">Out of Stock</p>
+                        <p class="alert-count"><strong id="outStockCount">0</strong> medicines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<script>
+// ================= DATE =================
+function updateDateTime() {
+    const el = document.getElementById("dateTime");
+    if (el) {
+        el.innerText = new Date().toLocaleString();
+    }
+}
+setInterval(updateDateTime, 1000);
+
+
+// ================= LOAD STATS =================
+async function loadStats() {
+    try {
+        const res = await fetch("http://localhost:3000/dashboard-stats");
+        const data = await res.json();
+
+        document.getElementById("totalMed").innerText = data.TOTAL;
+        document.getElementById("lowStock").innerText = data.LOW_STOCK;
+        document.getElementById("expired").innerText = data.EXPIRED;
+        document.getElementById("outStock").innerText = data.OUT_STOCK;
+
+        // Update alert counts
+        document.getElementById("lowStockCount").innerText = data.LOW_STOCK;
+        document.getElementById("expiredCount").innerText = data.EXPIRED;
+        document.getElementById("outStockCount").innerText = data.OUT_STOCK;
+
+        // Load staff statistics
+        loadStaffStats();
+
+    } catch (err) {
+        console.error("Stats error:", err);
+    }
+}
+
+// ================= LOAD STAFF STATS =================
+async function loadStaffStats() {
+    try {
+        const res = await fetch("http://localhost:3000/staff");
+        const staffData = await res.json();
+
+        // Calculate staff statistics from fetched data
+        const total = staffData.length;
+        const available = staffData.filter(s => s.status === 'Available').length;
+        const onLeave = staffData.filter(s => s.status === 'On Leave').length;
+        const active = staffData.filter(s => s.shift === 'Active' || s.status === 'Active').length;
+
+        document.getElementById("totalStaff").innerText = total;
+        document.getElementById("availableStaff").innerText = available;
+        document.getElementById("staffOnLeave").innerText = onLeave;
+        document.getElementById("shiftActive").innerText = active;
+
+    } catch (err) {
+        // Fallback to mock data if API not available
+        console.error("Staff data error:", err);
+        document.getElementById("totalStaff").innerText = "12";
+        document.getElementById("availableStaff").innerText = "8";
+        document.getElementById("staffOnLeave").innerText = "2";
+        document.getElementById("shiftActive").innerText = "10";
+    }
+}
+
+
+// ================= LOAD SALES =================
+async function loadSales() {
+    try {
+        const res = await fetch("http://localhost:3000/sales-dashboard");
+        const data = await res.json();
+
+        document.getElementById("todaySales").innerText = "₹" + data.todaySales;
+        document.getElementById("medicinesIssued").innerText = data.issued;
+        document.getElementById("weeklySales").innerText = "₹" + data.weekly;
+        document.getElementById("monthlySales").innerText = "₹" + data.monthly;
+
+    } catch (err) {
+        console.error("Sales error:", err);
+    }
+}
+
+
+// ================= INITIAL LOAD =================
+function initDashboard() {
+    updateDateTime();
+    loadStats();
+    loadSales();
+    loadStaffStats(); // ✅ ADD THIS
+}
+initDashboard();
+
+
+// ================= AUTO REFRESH =================
+setInterval(() => {
+    loadStats();
+    loadSales();
+    loadStaffStats(); // ✅ ADD THIS
+}, 10000);
+
+// ================= STAFF STATS =================
+async function loadStaffStats() {
+  try {
+    const res = await fetch("http://localhost:3000/staff-stats");
+    const data = await res.json();
+
+    document.getElementById("totalStaff").innerText = data.TOTAL || 0;
+    document.getElementById("availableStaff").innerText = data.AVAILABLE || 0;
+    document.getElementById("staffOnLeave").innerText = data.ON_LEAVE || 0;
+    document.getElementById("shiftActive").innerText = data.ACTIVE || 0;
+
+  } catch (err) {
+    console.error("Dashboard staff error:", err);
+  }
+}
+</script>
+
+</body>
+</html>

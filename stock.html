@@ -1,0 +1,52 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Manage Stock</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="stock.js" defer></script>
+    </head>
+    <body class="module-body">
+
+    <div class="stock-container">
+
+        <h2>📦 Manage Stock</h2>
+
+        <!-- 🔍 SEARCH SECTION -->
+        <div class="search-box">
+            <input type="text" id="searchId" placeholder="Medicine ID">
+            <input type="text" id="searchName" placeholder="Medicine Name">
+            <input list="categoryList" id="searchCategory" placeholder="Category">
+            <datalist id="categoryList">
+                <option value="Tablet">
+                <option value="Capsule">
+                <option value="Syrup">
+                <option value="Injection">
+                <option value="Ointment">
+                <option value="Drops">
+                <option value="Inhaler">
+                <option value="Cream">
+            </datalist>
+
+            <button onclick="searchMedicine()">Search</button>
+        </div>
+
+        <!-- 📊 TABLE -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Medicine ID</th>
+                    <th>Medicine Name</th>
+                    <th>Category</th>
+                    <th>Available Quantity</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="stockTable"></tbody>
+        </table>
+
+    </div>
+
+    </body>
+    </html>
+

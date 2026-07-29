@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Management</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="medicine.js" defer></script>
+</head>
+
+<body class="module-body">
+<div class="module-container">
+
+    <h2>💊 Medicine Management</h2>
+
+    <form id="medicineForm">
+
+        <div class="form-grid">
+
+            <input type="text" id="medId" placeholder="Medicine ID" required>
+            <input type="text" id="medName" placeholder="Medicine Name" required>
+
+            <input list="categoryList" id="category" placeholder="Category" required>
+            <input type="number" id="price" placeholder="Price" required>
+
+            <input type="number" id="quantity" placeholder="Quantity" required>
+            <input type="date" id="expiry" required>
+            <input type="text" id="loc" placeholder="Location (Rack 1)" required>
+
+        </div>
+
+        <datalist id="categoryList">
+            <option value="Tablet">
+            <option value="Capsule">
+            <option value="Syrup">
+            <option value="Injection">
+            <option value="Ointment">
+            <option value="Drops">
+            <option value="Inhaler">
+            <option value="Cream">
+        </datalist>
+
+        <button type="submit" class="add-btn">Add Medicine</button>
+
+        <button type="button" onclick="goToUpdatePage()" class="update-btn-top">
+            ✏️ Want To Update Me ?
+        </button>
+
+    </form>
+
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Expiry</th>
+            <th>Action</th>
+            <th>Location</th>
+        </tr>
+        </thead>
+        <tbody id="medicineTableBody"></tbody>
+    </table>
+
+</div>
+</body>
+</html>

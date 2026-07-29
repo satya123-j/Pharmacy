@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Issue Medicine</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="issue.js" defer></script>
+</head>
+<body class="module-body">
+
+    <div class="issue-container">
+        <h2>🧑‍🎓 Issue Medicine to Student</h2>
+
+        <form id="issueForm">
+            <input type="text" id="studentId" placeholder="Student Reg No" required>
+            <input type="text" id="studentName" placeholder="Student Name" required>
+            <input type="number" id="medicineId" placeholder="Medicine ID" required>
+            <input type="text" id="medicineName" placeholder="Medicine Name" required>
+            <input type="number" id="issueQty" placeholder="Quantity" required>
+
+            <button type="submit">Issue Medicine</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Reg No</th>
+                    <th>Name</th>
+                    <th>Medicine</th>
+                    <th>Qty</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody id="issueTable"></tbody>
+        </table>
+    </div>
+
+</body>
+</html>

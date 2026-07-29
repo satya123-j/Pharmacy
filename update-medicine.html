@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Medicine</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="update-medicine.js" defer></script>
+</head>
+<body>
+
+<div class="card">
+    <h2>✏️ Update Medicine</h2>
+
+    <div class="form-box">
+
+        <label>Medicine ID</label>
+        <input id="id" disabled>
+
+        <label>Medicine Name</label>
+        <input id="name">
+
+        <label>Category</label>
+        <input id="category">
+
+        <label>Price</label>
+        <input id="price">
+
+        <label>Quantity</label>
+        <input id="qty">
+
+        <label>Expiry Date</label>
+        <input id="expiry" type="date">
+
+    </div>
+
+    <button onclick="updateMedicine()" class="main-btn">
+    Update Medicine
+</button>
+    
+</div>
+
+</body>
+</html>
